@@ -6008,7 +6008,6 @@ TORCH_FUNCS = {
     "تورش_نود_ونينج_بلوك": "torch.Node.owningBlock",
     "تورش_نود_ي": "torch.Node.i",
     "تورش_نود_ي_2": "torch.Node.i_",
-    "تورش_نود_يس": "torch.Node.is",
     "تورش_نود_يس_2": "torch.Node.is_",
     "تورش_نود_يس_بعد": "torch.Node.isAfter",
     "تورش_نود_يس_قبل": "torch.Node.isBefore",
