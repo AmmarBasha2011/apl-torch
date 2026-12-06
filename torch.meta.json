@@ -1,0 +1,15 @@
+{
+ "lib": "torch",
+ "published_words": 7175,
+ "published_funcs": 6759,
+ "published_consts": 416,
+ "dropped_syntax": 1,
+ "dropped_paths": [
+  "torch.Node.is"
+ ],
+ "reason": "path is not a valid Python expression (a module segment starting with a digit, or a path the parser rejects), so the word can never run",
+ "after_words": 7174,
+ "after_funcs": 6758,
+ "after_consts": 416,
+ "operation": "surgical drop, generated file edited in place, nothing else changed"
+}
